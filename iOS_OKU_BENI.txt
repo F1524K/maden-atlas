@@ -1,0 +1,8 @@
+﻿MadenAtlas iOS Mobil Kullanım Notu
+
+1. Bu klasördeki index.html dosyasını iPhone'a aktar.
+2. iPhone'da Dosyalar uygulamasından index.html dosyasını aç.
+3. Paylaş menüsünden istersen Ana Ekrana Ekle seçeneğiyle uygulama gibi kullan.
+4. İnternet varsa 3B görünüm için Three.js daha iyi çalışır; internet yoksa uygulamanın ana eğitim modülleri yine açılır.
+
+Hazırlayan: Faik Can Kahya
